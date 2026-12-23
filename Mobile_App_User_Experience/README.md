@@ -109,7 +109,7 @@ The analysis produced the following results:
     section-device combinations (319.91 seconds).
 
 More detailed results and business recommendations are available in
-[`Key_Findings_Complete.md`](Key_Findings.md).
+[`Mobile_App_User_Experience/Key_Findings_Complete.md`](Key_Findings.md).
 
 ## Business Recommendations
 
