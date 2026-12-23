@@ -108,8 +108,6 @@ The analysis produced the following results:
     Settings on Android had the longest average duration among the
     section-device combinations (319.91 seconds).
 
-More detailed results and business recommendations are available in
-[`Mobile_App_User_Experience/Key_Findings_Complete.md`](Key_Findings.md).
 
 ## Business Recommendations
 
